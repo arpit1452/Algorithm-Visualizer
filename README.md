@@ -1,70 +1,111 @@
-# Getting Started with Create React App
+# Algorithm Visualization Platform 🚀
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 
-## Available Scripts
+An interactive, educational platform designed to visualize complex Sorting, Searching, and Scheduling algorithms. Built with React for dynamic state management and customized Google Charts for timeline visualizations.
 
-In the project directory, you can run:
+🔗 **Live Demo:** [View on Netlify](https://storied-cuchufli-cc7e27.netlify.app/)
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📖 Overview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This project serves as a comprehensive visual aid for students and developers to understand the internal mechanics of popular algorithms. It features a hybrid architecture:
+-   **React Frontend:** Handles the interactive state and animation for Searching and Sorting algorithms.
+-   **Embedded Static Module:** A highly optimized, vanilla JavaScript module within the `public` directory specifically designed for precise CPU Scheduling simulations using Gantt charts.
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+-   **Algorithmic Animations:** Step-by-step visualization of sorting and searching processes.
+-   **CPU Scheduling Simulation:**
+    -   Interactive Gantt Charts (Google Charts)
+    -   Timeline Views
+    -   Detailed Process Statistics (Wait Time, Turnaround Time, etc.)
+-   **Customizable Inputs:** User-defined array sizes, animation speeds, and process attributes (Arrival Time, Burst Time, Priorities).
+-   **Responsive Design:** optimized for various screen sizes using Tailwind CSS and custom media queries.
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+-   **Frontend:** React.js (v18), Create React App
+-   **Styling:** Tailwind CSS, Vanilla CSS (Glassmorphism effects)
+-   **Visualization:**
+    -   **Chart.js**: Statistical bar/line charts.
+    -   **Google Charts**: Gantt and Timeline visualizations.
+    -   **tsparticles**: Interactive background particle effects.
+-   **Deployment:** Netlify (Frontend) / Render (Legacy Backend services removed for this release).
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧩 Algorithms Covered
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 🔍 Searching Algorithms
+-   **Linear Search:** Sequential checking of elements.
+-   **Binary Search:** Divide and conquer on sorted arrays.
+-   **Ternary Search:** Divide into three parts for faster convergence.
 
-### `npm run eject`
+### 📶 Sorting Algorithms
+-   **Bubble Sort:** Pairwise swapping of adjacent elements.
+-   **Quick Sort:** Partitioning based on a pivot.
+-   **Insertion Sort:** Building a sorted array one item at a time.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### ⏱️ Scheduling Algorithms (CPU)
+-   **FCFS (First-Come, First-Served)**
+-   **SJF (Shortest Job First)**
+-   **SRTF (Shortest Remaining Time First)**
+-   **LJF (Longest Job First)**
+-   **LRTF (Longest Remaining Time First)**
+-   **Round Robin (RR)** with custom Time Quantum.
+-   **Priority Scheduling** (Preemptive & Non-preemptive).
+-   **HRRN (Highest Response Ratio Next)**.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Getting Started
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Prerequisites
+-   Node.js (v14 or higher)
+-   npm or yarn
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Installation
 
-## Learn More
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/yourusername/algo-vis.git
+    cd algo-vis
+    ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2.  **Install Dependencies**
+    ```bash
+    cd algo
+    npm install
+    ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3.  **Run Locally**
+    ```bash
+    npm start
+    ```
+    The app will launch in your browser at `http://localhost:3000`.
 
-### Code Splitting
+## 📂 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+algo/
+├── src/                # React Source Code
+│   ├── pages/          # Sorting/Searching Logic
+│   ├── home/           # Landing Page Components
+│   └── App.js          # Main Routing
+└── public/
+    └── Scheduling/     # Standalone Scheduler Module
+        ├── algo.html   # Scheduler Interface
+        └── script.js   # Scheduling Logic Engine
+```
 
-### Analyzing the Bundle Size
+## 🤝 Contributing
+Contributions are welcome! Please fork the repository and create a pull request for any new algorithms or features.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1.  Fork the Project
+2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4.  Push to the Branch (`git push origin feature/AmazingFeature`)
+5.  Open a Pull Request
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📄 License
+Distributed under the MIT License. See `LICENSE` for more information.
